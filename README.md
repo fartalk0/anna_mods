@@ -22,4 +22,4 @@ What to do:
 
 All art was edited quick and dirty in Paint - forks with better assets are welcome :)
 
-Mod link: fartalk_mods.s4r4.com/sister_aki.anmod
+Mod link: https://fartalk_mods.s4r4.com/sister_aki.anmod
