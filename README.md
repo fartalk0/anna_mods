@@ -24,3 +24,5 @@ All art was edited quick and dirty in Paint - forks with better assets are welco
 
 Mod link: https://fartalk_mods.s4r4.com/sister_aki.anmod
 https://github.com/77b043c7-9809-4368-92db-386ed867d305
+
+https://github.com/fartalk0/anna_mods/blob/386a8cef87c3ebcdb865ef8fa01305be1a76d041/sister_aki.anmod
