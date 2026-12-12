@@ -1,6 +1,6 @@
 # Aki the Sister - Your little sister moves to town.
 
-#What's in it:
+What's in it:
 - New character Aki with her own flat, daily routine, outfits and expressions
 - She visits on her own - mornings, afternoons, evenings — and sometimes stays the night
 - New items: ice cream, aphrodisiac, samples
@@ -8,7 +8,7 @@
 - Phone chats with pics, keyhole peeks, macroscene scenes
 - Extras tied to her visits: dares, suspicion and confrontations, quiet-date rules with Anna
 
-#What to do:
+What to do:
 1. Just play — from day 3 she might show up in the evening
 2. You can now make coffee for Anna and Aki - what you put in it is up to you
 3. Now you can jerk off all day to real porn pics now, but careful - if someone's home they might catch you
@@ -22,4 +22,4 @@
 
 All art was edited quick and dirty in Paint - forks with better assets are welcome :)
 
-Mod link: fartalk_mods.s4r4.com/aki_mod.anmod
+Mod link: fartalk_mods.s4r4.com/sister_aki.anmod
