@@ -1,0 +1,12 @@
+{
+  "id": "sister.aki",
+  "name": "Aki the Sister",
+  "version": "1.2.0",
+  "model": 1,
+  "gameVersion": ">=1.4.3",
+  "author": "port",
+  "description": "Aki moves to town: visits, coffee, ice cream, dares, quiet dates and the bull arrangement. Mara and beach-rock content are not included.",
+  "entry": "mod.js",
+  "depends": [],
+  "priority": 100
+}

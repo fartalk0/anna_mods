@@ -1,0 +1,22 @@
+{
+  "iceCream": {
+    "name": "Ice cream",
+    "desc": "A tub of something cold and sweet. Aki has a weakness for it.",
+    "icon": "food"
+  },
+  "aphrodisiac": {
+    "name": "Aphrodisiac",
+    "desc": "A powder from the drugstore. Dissolves in coffee. Does what it says.",
+    "icon": "pill"
+  },
+  "spermOwn": {
+    "name": "Your sample",
+    "desc": "A small jar. Keep it out of sight.",
+    "icon": "sparkles"
+  },
+  "spermBull": {
+    "name": "His sample",
+    "desc": "Scraped from a used condom. Warm. Wrong.",
+    "icon": "sparkles"
+  }
+}

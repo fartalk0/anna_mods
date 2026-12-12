@@ -1,0 +1,58 @@
+{
+  "aki": {
+    "name": "Aki",
+    "desc": "Your younger sister. Just moved to town, already treating the flat like a second home.",
+    "start": {
+      "map": "town",
+      "location": "akiHome"
+    },
+    "known": true,
+    "image": "mod:sister.aki/img/characters/aki/casual/neutral.png",
+    "variants": {
+      "outfits": [
+        "casual",
+        "pyjamas",
+        "towel"
+      ],
+      "expressions": [
+        "neutral",
+        "laughing",
+        "surprised",
+        "blush",
+        "annoyed",
+        "thinking",
+        "sleepy"
+      ],
+      "outfit": "casual",
+      "expression": "neutral",
+      "drawn": {
+        "casual": [
+          "neutral",
+          "blush"
+        ],
+        "pyjamas": [
+          "neutral",
+          "blush"
+        ],
+        "towel": [
+          "neutral",
+          "blush"
+        ]
+      },
+      "images": {
+        "casual": {
+          "neutral": "mod:sister.aki/img/characters/aki/casual/neutral.png",
+          "blush": "mod:sister.aki/img/characters/aki/casual/blush.png"
+        },
+        "pyjamas": {
+          "neutral": "mod:sister.aki/img/characters/aki/pyjamas/neutral.png",
+          "blush": "mod:sister.aki/img/characters/aki/pyjamas/blush.png"
+        },
+        "towel": {
+          "neutral": "mod:sister.aki/img/characters/aki/towel/neutral.png",
+          "blush": "mod:sister.aki/img/characters/aki/towel/blush.png"
+        }
+      }
+    }
+  }
+}

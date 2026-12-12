@@ -1,0 +1,290 @@
+{
+  "akiFlat": {
+    "name": "Aki's flat",
+    "parent": "town",
+    "width": 800,
+    "height": 500,
+    "spawn": [
+      310,
+      440
+    ],
+    "rooms": {
+      "studio": {
+        "name": "Aki's flat",
+        "tone": "home",
+        "floor": "M60 40 H480 V240 H740 V460 H60 Z",
+        "label": [
+          72,
+          448
+        ]
+      },
+      "bath": {
+        "name": "Bathroom",
+        "tone": "home",
+        "floor": "M480 40 H740 V240 H480 Z",
+        "label": [
+          492,
+          58
+        ]
+      }
+    },
+    "walls": [
+      [
+        60,
+        40,
+        740,
+        40
+      ],
+      [
+        60,
+        40,
+        60,
+        460
+      ],
+      [
+        740,
+        40,
+        740,
+        460
+      ],
+      [
+        60,
+        460,
+        290,
+        460,
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        330,
+        460,
+        740,
+        460,
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        480,
+        40,
+        480,
+        200,
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        480,
+        240,
+        740,
+        240
+      ]
+    ],
+    "windows": [
+      [
+        57,
+        90,
+        6,
+        100,
+        "right"
+      ],
+      [
+        650,
+        37,
+        90,
+        6,
+        "down"
+      ]
+    ],
+    "lamps": {
+      "desk": {
+        "name": "Laptop glow",
+        "x": 110,
+        "y": 315,
+        "room": "studio",
+        "on": true
+      },
+      "bath": {
+        "name": "Bathroom light",
+        "x": 610,
+        "y": 150,
+        "room": "bath",
+        "on": false
+      }
+    },
+    "lights": [
+      {
+        "x": 260,
+        "y": 240,
+        "r": 160,
+        "kind": "ceiling"
+      },
+      {
+        "x": 610,
+        "y": 140,
+        "r": 80,
+        "kind": "ceiling"
+      }
+    ],
+    "decor": "\n  <g class=\"decor\">\n    <rect class=\"metal\" x=\"438\" y=\"50\" width=\"38\" height=\"38\" rx=\"2\"/><path class=\"detail\" d=\"M444 80 H470\"/>\n    \n    <rect class=\"cloth\" x=\"220\" y=\"330\" width=\"130\" height=\"55\" rx=\"8\"/>\n    <rect class=\"cushion\" x=\"234\" y=\"342\" width=\"102\" height=\"43\" rx=\"4\"/>\n    <rect class=\"screen\" x=\"260\" y=\"300\" width=\"60\" height=\"8\" rx=\"2\"/>\n    <rect x=\"330\" y=\"390\" width=\"100\" height=\"24\" rx=\"2\"/><path class=\"detail\" d=\"M380 390 V414 \"/>\n    <circle class=\"metal\" cx=\"430\" cy=\"420\" r=\"12\"/><circle class=\"metal\" cx=\"430\" cy=\"420\" r=\"3.5999999999999996\"/>\n    <rect class=\"mat\" x=\"300\" y=\"428\" width=\"40\" height=\"16\" rx=\"2\" stroke-dasharray=\"3 3\"/>\n    \n    <rect class=\"ceramic\" x=\"690\" y=\"170\" width=\"40\" height=\"30\" rx=\"3\"/>\n    <circle class=\"water\" cx=\"710\" cy=\"187\" r=\"9.375\"/>\n    <path class=\"detail\" d=\"M710 174 V180\"/>\n    <rect class=\"ceramic\" x=\"526\" y=\"168\" width=\"10\" height=\"24\" rx=\"2\"/><ellipse class=\"ceramic\" cx=\"550\" cy=\"180\" rx=\"12\" ry=\"14\"/>\n  </g>\n",
+    "doors": {
+      "front": {
+        "name": "Front door",
+        "hinge": [
+          290,
+          460
+        ],
+        "closed": [
+          330,
+          460
+        ],
+        "open": [
+          290,
+          420
+        ],
+        "isOpen": false,
+        "exit": true
+      },
+      "bath": {
+        "name": "Bathroom door",
+        "hinge": [
+          480,
+          200
+        ],
+        "closed": [
+          480,
+          240
+        ],
+        "open": [
+          520,
+          200
+        ],
+        "isOpen": true
+      }
+    },
+    "locations": {
+      "bed": {
+        "name": "Her bed",
+        "desc": "Unmade. A phone charger, a hair tie, and a book she is not reading.",
+        "x": 70,
+        "y": 50,
+        "w": 120,
+        "h": 180,
+        "svg": "\n    <rect class=\"linen\" x=\"70\" y=\"50\" width=\"120\" height=\"180\" rx=\"6\"/>\n    <rect class=\"pillow\" x=\"82\" y=\"62\" width=\"42\" height=\"30\" rx=\"5\"/><rect class=\"pillow\" x=\"136\" y=\"62\" width=\"42\" height=\"30\" rx=\"5\"/>\n    <path class=\"detail\" d=\"M70 110 H190\"/>"
+      },
+      "wardrobe": {
+        "name": "Wardrobe",
+        "desc": "One drawer is not quite shut.",
+        "x": 200,
+        "y": 50,
+        "w": 70,
+        "h": 110,
+        "svg": "\n    <rect x=\"200\" y=\"50\" width=\"70\" height=\"110\" rx=\"2\"/>\n    <circle class=\"metal\" cx=\"205\" cy=\"101\" r=\"2\"/><circle class=\"metal\" cx=\"205\" cy=\"109\" r=\"2\"/>",
+        "actions": [
+          "akiUnderwear"
+        ]
+      },
+      "desk": {
+        "name": "Her laptop",
+        "desc": "Open. The screen is still warm.",
+        "x": 70,
+        "y": 300,
+        "w": 100,
+        "h": 120,
+        "svg": "<rect x=\"70\" y=\"300\" width=\"60\" height=\"120\" rx=\"3\"/><rect class=\"screen\" x=\"78\" y=\"340\" width=\"10\" height=\"40\" rx=\"2\"/>\n    <rect x=\"137\" y=\"349\" width=\"22\" height=\"22\" rx=\"6\"/>\n    <path class=\"detail\" d=\"M159 352 V368\" stroke-width=\"3\"/>",
+        "actions": [
+          "akiPcHistory"
+        ]
+      },
+      "kitchen": {
+        "name": "Kitchen nook",
+        "desc": "A kettle, two mugs, and a fridge with nothing in it.",
+        "x": 300,
+        "y": 55,
+        "w": 120,
+        "h": 45,
+        "svg": "\n    <rect class=\"stone\" x=\"300\" y=\"55\" width=\"120\" height=\"45\" rx=\"2\"/>\n    <rect class=\"water\" x=\"310.4\" y=\"65.5\" width=\"32\" height=\"24\" rx=\"4\"/>\n    <circle class=\"metal\" cx=\"326.4\" cy=\"77.5\" r=\"3\"/>\n    <circle class=\"hob\" cx=\"377.4\" cy=\"68.5\" r=\"6\"/><circle class=\"hob\" cx=\"395.4\" cy=\"68.5\" r=\"6\"/>\n    <circle class=\"hob\" cx=\"377.4\" cy=\"86.5\" r=\"6\"/><circle class=\"hob\" cx=\"395.4\" cy=\"86.5\" r=\"6\"/>",
+        "actions": [
+          "giveIceCream"
+        ]
+      },
+      "bathtub": {
+        "name": "Bathtub",
+        "desc": "A hair on the porcelain. The water is cold.",
+        "x": 540,
+        "y": 60,
+        "w": 150,
+        "h": 70,
+        "svg": "\n    <rect class=\"ceramic\" x=\"540\" y=\"60\" width=\"150\" height=\"70\" rx=\"10\"/>\n    <rect class=\"water\" x=\"550\" y=\"70\" width=\"130\" height=\"50\" rx=\"25\"/>\n    <circle class=\"metal\" cx=\"562\" cy=\"95\" r=\"3\"/>",
+        "actions": []
+      }
+    },
+    "desc": "Rented, barely furnished, and somehow already smells like her.",
+    "obstacles": [
+      [
+        70,
+        50,
+        120,
+        180
+      ],
+      [
+        200,
+        50,
+        70,
+        110
+      ],
+      [
+        300,
+        55,
+        120,
+        45
+      ],
+      [
+        438,
+        50,
+        38,
+        60
+      ],
+      [
+        70,
+        300,
+        100,
+        120
+      ],
+      [
+        220,
+        330,
+        130,
+        55
+      ],
+      [
+        330,
+        390,
+        100,
+        24
+      ],
+      [
+        540,
+        60,
+        150,
+        70
+      ],
+      [
+        690,
+        170,
+        40,
+        30
+      ],
+      [
+        540,
+        175,
+        30,
+        34
+      ]
+    ]
+  }
+}
