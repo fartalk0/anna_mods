@@ -20,6 +20,4 @@ What to do:
 9. If Aki's ovulating she might peek during your quiet-date - looks safe at first, but...
 10. After the "special quiet-date" her whole attitude shifts, so go back and try points 2 and 4 again for more
 
-All art was edited quick and dirty in Paint - forks with better assets are welcome :)
-
 Mod link: https://github.com/fartalk0/anna_mods/releases/download/v1.3.5/sister_aki_1.3.5.anmod
